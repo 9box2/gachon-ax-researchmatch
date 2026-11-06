@@ -9,6 +9,15 @@
 
 2026 가천 AX 챌린지 · 팀 프로젝트
 
+## 프로젝트 정보
+
+| 항목 | 내용 |
+|---|---|
+| 완료일 | 2026-11-06 |
+| 진행 상태 | 완료 (웹 프로토타입) |
+| 유형 | 3인 팀 프로젝트 |
+| 결과물 | [웹사이트 체험하기](https://ax-researchmatch.vercel.app/) |
+
 [**Live Demo ↗**](https://ax-researchmatch.vercel.app/)
 
 ---
