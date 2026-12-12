@@ -1,10 +1,18 @@
-# ResearchMatch | 리서치매치
 
-**AI 기반 교수 맞춤형 연구과제 추천 및 공동연구 매칭 플랫폼**
+# ResearchMatch
 
-2026 가천 AX 챌린지
+### AI 기반 교수 맞춤형 연구과제 추천 및 공동연구 매칭 플랫폼
 
-[**🌐 웹사이트 체험하기**](https://ax-researchmatch.vercel.app/)
+![AI](https://img.shields.io/badge/AI-555555?style=flat)
+![Recommendation System](https://img.shields.io/badge/Recommendation%20System-555555?style=flat)
+![Embedding](https://img.shields.io/badge/Embedding-555555?style=flat)
+
+2026 가천 AX 챌린지 · 팀 프로젝트
+
+[**Live Demo ↗**](https://ax-researchmatch.vercel.app/)
+
+---
+
 
 ## 1. 프로젝트 배경
 
